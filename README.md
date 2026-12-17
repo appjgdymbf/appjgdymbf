@@ -9,6 +9,27 @@
 
 </div>
 
+
+---
+
+<a href="https://appjgdymbf.github.io/moze/">
+  <img src="https://appjgdymbf.github.io/moze/shots/04_sabre_fan.jpg" alt="墨泽 MOZE · 彩墨刀扇" width="100%">
+</a>
+
+## 🌧️ 墨泽 MOZE · 雨停之后，去湖心拔刀
+
+**雨刚停。去湖心，拔刀。** 一个打开浏览器就能玩的东方水墨动作小品：走过满地积水的湖岸与亮着暖灯的钢铁栈桥，用一把弯刀斩出彩墨刀扇。
+
+<p>
+  <a href="https://appjgdymbf.github.io/moze/play/"><img alt="在线试玩" src="https://img.shields.io/badge/▶_在线试玩-MOZE-d9a65e?style=for-the-badge"></a>
+  <a href="https://appjgdymbf.github.io/moze/"><img alt="项目主页" src="https://img.shields.io/badge/项目主页-雨停之后-0f1a20?style=for-the-badge"></a>
+  <a href="https://github.com/appjgdymbf/moze"><img alt="源码" src="https://img.shields.io/badge/Three.js_/_WebGL2-源码-36BCF7?style=for-the-badge"></a>
+</p>
+
+![雨后初晴的湖畔](https://appjgdymbf.github.io/moze/shots/08_pavilion.jpg)
+
+> 曲瓦听湖亭 · 彩墨刀扇 · 雨后积水映着钢桥与古亭 · 可走上去的 SECTOR 07 钢铁栈桥与湖心雷达站。
+
 ---
 
 ### 📊 GitHub Stats
